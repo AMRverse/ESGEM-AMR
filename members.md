@@ -28,8 +28,8 @@ toc: true
 ### *Klebsiella pneumoniae*
 *Kat Holt/Kara Tsang*, Adam Komorowski, Ørjan Samuelsen, Sally Partridge, Sandra Reuter, Richard Goodman, Teresa Coque, Bogdan Iorga, Clement Tsui, Margaret Lam, Priyanka Khopkar-Kale, Varun Shamanna, Sam Lipworth, Deepali Desai, Luis Gustavo Carvalho Pacheco, Iren Høyland Löhr, Daniela M Cirillo, Adrian Egli, Francesca Saluzzo, Nicholas Feasey, João Perdigão, Timothy Walsh, Kelly Wyres, Vera Manageiro, Louise Teixeira-Cerdeira, David Wareham, Rafael Cantón, Ramon Maluping, Vindana Chibabhai, Chaitanya Tellapragada, Virginia Batignani, Daniel Gyamfi Amoako +[KlebNet Geno/Pheno Consortium](https://klebnet.org/amrgenopheno/)
 
-### *Klebsiella oxytoca complex*
-*Jane Hawkey*, Lesley Hoyles
+### *Klebsiella oxytoca* complex
+*Jane Hawkey*, Lesley Hoyles, João Pedro Furlan, Po-Yu Liu, Po-Hsiu Huang, Bogdan Iorga, Vera Manageiro, Benjamin Parcell, Roberto Sierra, Diego Andrey, Miglė Gabrielaitė, Rahul Garg, Elita	Jauneikaite, Janko Sattler, Lorena Lopez cerero, Kelly Wyres
 
 ### *Escherichia coli/Shigella* 
 **Ebenezer Foster-Nyarko/Kat Holt** Pieter-Jan Ceyssens, Carolina Silva Nodari, Soe Yu Naing, Richard Goodman, Elena Martinez, Teresa Coque, Ramon Maluping, Gültekin Ünal, Bogdan Iorga, Sally Partridge, Sam Lipworth, Adrian Egli, Timothy Walsh, Vera Manageiro, Benjamin Parcell, Rafael Cantón, Zoe Dyson, Caroline Maluleka, Silvia Argimón, Chaitanya Tellapragada, Daniel Gyamfi	Amoako
@@ -89,7 +89,7 @@ Pieter-Jan Ceyssens, Cyril Savin
 **Charlotte Michel**, Lucie Amoureux, Miglė Gabrielaitė, Lisa Påhlman
 
 ### *Aeromonas* 
-**Po-Yu Liu**, João Pedro Furlan, Hsien-Po Huang, Po-Hsiui Huang, Ting-Kuang Yeh, Mauri Federica
+**Po-Yu Liu**, João Pedro Furlan, Hsien-Po Huang, Po-Hsiu Huang, Ting-Kuang Yeh, Mauri Federica
 
 ### *Listeria*
 Alexandra Moura
